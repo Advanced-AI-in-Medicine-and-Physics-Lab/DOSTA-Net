@@ -8,7 +8,7 @@
 Artery extraction from X-ray coronary angiography (XCA) images is essential for accurate diagnosis and treatment of coronary artery diseases. This project introduces **DOSTA-Net**, a deep learning framework that leverages synthetic temporal XCA data for training without requiring manual annotations.
 
 | **[Paper Link](https://ieeexplore.ieee.org/document/11369450)** |
-**[Pretrained Model Weights](https://drive.google.com/file/d/1ORcWla7-Ca-b07PasN7dhPU-PVGjxXwF/view?usp=sharing)** |
+**[Pretrained Model Weights](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/DOSTA-Net/releases/tag/v1.0.0)** |
 
 
 ---
@@ -47,7 +47,12 @@ pip install -r requirements.txt
 
 Before running inference, please download the pretrained model weights and place them in the weights/ folder. 
 
-You can download our pretrained model from the [Releases](https://drive.google.com/file/d/1ORcWla7-Ca-b07PasN7dhPU-PVGjxXwF/view?usp=sharing) page.
+You can download our pretrained model from the [Releases](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/DOSTA-Net/releases/tag/v1.0.0) page:
+
+```bash
+mkdir -p weights
+wget -P weights https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/DOSTA-Net/releases/download/v1.0.0/checkpoint_DOSTANet.pth
+```
 
 To run inference using pretrained weights:
 
